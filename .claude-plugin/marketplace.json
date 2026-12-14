@@ -1,0 +1,14 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "claude-mods"
+  },
+  "description": "Mods for Claude Code",
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./prompt-master",
+      "description": "One-click button that rewrites your rough draft into a clearer prompt, for review before you send"
+    }
+  ]
+}
