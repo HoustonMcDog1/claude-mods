@@ -78,7 +78,7 @@ export const register: Register = on => {
     if (armed && !e.command && e.text.trim()) {
       await update($, isArmed, () => false)
       void run($, e.text.trim())
-      return { drop: 'Prompt Master is rewriting this instead of sending it.' }
+      return { drop: 'Not sent. Prompt Master is rewriting it, and the new version will appear in the box below.' }
     }
     void update($, original, () => null).catch(() => undefined)
     void update($, pending, () => null).catch(() => undefined)
